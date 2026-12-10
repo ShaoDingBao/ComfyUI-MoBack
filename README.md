@@ -56,15 +56,12 @@ Replace fragile 40-node **SAM2 + Matting + Inpainting + IC-Light** spaghetti gra
 | **Task B — Background Reference** | Source video + 1–3 background images + anchor frames | Placing subjects into an exact studio, location, or product backdrop | [`task_b_bg_reference.json`](example_workflows/task_b_bg_reference.json) |
 | **Task C — Keyframe Propagation** | Source video + 1–3 edited keyframes + anchor frames | Edit frame `0` (or `0,24,48`) with Flux / Qwen-Image-Edit inside ComfyUI and propagate across the whole clip | [`task_c_keyframe_propagation.json`](example_workflows/task_c_keyframe_propagation.json) |
 
-```mermaid
-flowchart LR
-    V["LoadVideo / VHS_LoadVideo"] --> E["MoBack Extract Anchor Frames<br/>(Optional: Task C)"]
-    E -->|"1-3 keyframes"| IMG["Flux / Qwen-Image-Edit<br/>(In-graph Edit)"]
-    L["MoBack-Turbo Single-File Loader<br/>(Scaled-FP8 / BF16)"] --> M["MoBack-Turbo Video Edit<br/>(4-Step Task A / B / C)"]
-    V -->|"source video"| M
-    IMG -->|"edited keyframes"| M
-    M -->|"VIDEO / IMAGE"| S["SaveVideo / VHS_VideoCombine"]
-```
+<p align="center">
+  <img src="assets/comfyui_workflow.png" alt="ComfyUI-MoBack Native Workflow Canvas" width="100%">
+</p>
+<p align="center">
+  <sub>Real ComfyUI canvas running <a href="example_workflows/task_c_keyframe_propagation.json"><code>task_c_keyframe_propagation.json</code></a> — drag any JSON from <a href="example_workflows/"><code>example_workflows/</code></a> straight into ComfyUI.</sub>
+</p>
 
 ---
 
