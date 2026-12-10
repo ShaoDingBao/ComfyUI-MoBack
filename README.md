@@ -2,8 +2,8 @@
 
 # ComfyUI-MoBack
 
-**Official Native ComfyUI Nodes for [MoBack-Turbo](https://github.com/Orange-3DV-Team/MoBack)**  
-*4-Step Mask-Free Video Background Replacement & Foreground Relighting (Wan 2.2 + Qwen3-VL)*
+**Official Native ComfyUI Nodes for [MoBack](https://github.com/Orange-3DV-Team/MoBack)**  
+*4-Step Mask-Free Video Background Replacement & Foreground Relighting (`MoBack-Turbo`, Wan 2.2 + Qwen3-VL)*
 
 <p>
   <a href="https://github.com/Orange-3DV-Team/MoBack"><img src="https://img.shields.io/badge/Main%20Repo-MoBack-2C78FF?style=flat-square&logo=github" alt="Main Repo"></a>
@@ -34,7 +34,7 @@ Replace messy 40-node **SAM2 + Matting + Inpainting + Relight** spaghetti graphs
 ## Installation
 
 ### Option 1: ComfyUI-Manager (Recommended)
-Search for **`ComfyUI-MoBack`** in **ComfyUI-Manager** and click **Install**.
+Search for **`ComfyUI-MoBack`** (`comfyui-moback`) in **ComfyUI-Manager** and click **Install**.
 
 ### Option 2: Manual Install (Linux & Windows)
 ```bash
