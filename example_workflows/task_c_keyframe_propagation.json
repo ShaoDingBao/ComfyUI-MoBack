@@ -1,0 +1,149 @@
+{
+  "last_node_id": 7,
+  "last_link_id": 6,
+  "nodes": [
+    {
+      "id": 7,
+      "type": "Note",
+      "pos": [0, -180],
+      "size": [960, 140],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "MoBack-Turbo — Task C (Keyframe Propagation)",
+      "properties": {"text": ""},
+      "widgets_values": [
+        "Edit 1-3 full keyframes (using Photoshop, Flux Kontext, Qwen-Image-Edit, etc.) and propagate the background & relighting across the entire video!\nTip: Use 'MoBack Extract Anchor Frames' below to grab frame 0 (or 0,24,48), pipe it into your favorite ComfyUI image-editing subgraph, and wire the edited IMAGE back into MoBackVideoEdit -> reference_images."
+      ]
+    },
+    {
+      "id": 1,
+      "type": "MoBackModelLoader",
+      "pos": [0, 0],
+      "size": [340, 130],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {"name": "moback_model", "type": "MOBACK_MODEL", "links": [1], "slot_index": 0}
+      ],
+      "properties": {"Node name for S&R": "MoBackModelLoader"},
+      "widgets_values": ["MoBack-Turbo", "Qwen3-VL-8B-Instruct", "Wan2.1_VAE.pth", true]
+    },
+    {
+      "id": 2,
+      "type": "LoadVideo",
+      "pos": [0, 180],
+      "size": [340, 250],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {"name": "VIDEO", "type": "VIDEO", "links": [2, 5], "slot_index": 0}
+      ],
+      "properties": {"Node name for S&R": "LoadVideo"},
+      "widgets_values": ["source.mp4"]
+    },
+    {
+      "id": 6,
+      "type": "MoBackExtractFrames",
+      "pos": [0, 470],
+      "size": [340, 140],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {"name": "video", "type": "VIDEO", "link": 5},
+        {"name": "images", "type": "IMAGE", "link": null}
+      ],
+      "outputs": [
+        {"name": "keyframes", "type": "IMAGE", "links": null, "slot_index": 0},
+        {"name": "anchor_frames", "type": "STRING", "links": null, "slot_index": 1}
+      ],
+      "properties": {"Node name for S&R": "MoBackExtractFrames"},
+      "widgets_values": ["0", 0, 1]
+    },
+    {
+      "id": 5,
+      "type": "LoadImage",
+      "pos": [0, 650],
+      "size": [340, 260],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {"name": "IMAGE", "type": "IMAGE", "links": [4], "slot_index": 0},
+        {"name": "MASK", "type": "MASK", "links": null, "slot_index": 1}
+      ],
+      "properties": {"Node name for S&R": "LoadImage"},
+      "widgets_values": ["edited_frame_0.png", "image"]
+    },
+    {
+      "id": 3,
+      "type": "MoBackVideoEdit",
+      "pos": [440, 0],
+      "size": [440, 520],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {"name": "moback_model", "type": "MOBACK_MODEL", "link": 1},
+        {"name": "video", "type": "VIDEO", "link": 2},
+        {"name": "images", "type": "IMAGE", "link": null},
+        {"name": "reference_images", "type": "IMAGE", "link": 4}
+      ],
+      "outputs": [
+        {"name": "video", "type": "VIDEO", "links": [3], "slot_index": 0},
+        {"name": "images", "type": "IMAGE", "links": null, "slot_index": 1}
+      ],
+      "properties": {"Node name for S&R": "MoBackVideoEdit"},
+      "widgets_values": [
+        "C: Keyframe Propagation",
+        "Propagate the edited background and lighting from Picture 1 at frame 0 throughout the video.",
+        42,
+        "fixed",
+        49,
+        0,
+        1,
+        "0",
+        "original",
+        720,
+        832,
+        480,
+        "auto",
+        false,
+        "auto",
+        24.0
+      ]
+    },
+    {
+      "id": 4,
+      "type": "SaveVideo",
+      "pos": [960, 0],
+      "size": [340, 280],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [{"name": "video", "type": "VIDEO", "link": 3}],
+      "outputs": [],
+      "properties": {"Node name for S&R": "SaveVideo"},
+      "widgets_values": ["video/MoBack-TaskC", "auto", "auto"]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 3, 0, "MOBACK_MODEL"],
+    [2, 2, 0, 3, 1, "VIDEO"],
+    [3, 3, 0, 4, 0, "VIDEO"],
+    [4, 5, 0, 3, 3, "IMAGE"],
+    [5, 2, 0, 6, 0, "VIDEO"]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}

@@ -1,0 +1,27 @@
+[project]
+name = "comfyui-moback"
+description = "Native in-process ComfyUI nodes for MoBack-Turbo: 4-step mask-free video background replacement & foreground relighting (Wan2.2 + Qwen3-VL, BF16 & FP8, Linux & Windows)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = [
+    "transformers>=4.57.0",
+    "diffusers>=0.35.0",
+    "peft>=0.15.0",
+    "accelerate>=1.0.0",
+    "safetensors>=0.5.0",
+    "av>=12.0.0",
+    "imageio>=2.35.0",
+    "imageio-ffmpeg>=0.5.0",
+    "einops>=0.8.0",
+]
+
+[project.urls]
+Repository = "https://github.com/ShaoDingBao/ComfyUI-MoBack"
+Homepage = "https://orange-3dv-team.github.io/MoBack/"
+Documentation = "https://github.com/ShaoDingBao/ComfyUI-MoBack#readme"
+"Bug Tracker" = "https://github.com/ShaoDingBao/ComfyUI-MoBack/issues"
+
+[tool.comfy]
+PublisherId = "shaodingbao"
+DisplayName = "ComfyUI-MoBack"
+Icon = "https://orange-3dv-team.github.io/MoBack/assets/brand/MoBack-icon.png"
