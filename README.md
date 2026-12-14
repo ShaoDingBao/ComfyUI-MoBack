@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://orange-3dv-team.github.io/MoBack/"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/MoBack-horizontal.webp" alt="MoBack" width="280"></a>
+  <a href="https://orange-3dv-team.github.io/MoBack/"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/MoBack-horizontal.webp" alt="MoBack" width="240"></a>
 </p>
 
 <h1 align="center">ComfyUI-MoBack</h1>
+
+<p align="center">Official nodes · <a href="https://github.com/ShaoDingBao">Dingbao Shao</a> · <a href="https://ymxbj.github.io/">Bojun Xiong</a> · <a href="https://orange-3dv-team.github.io/MoBack/#authors">All authors</a></p>
 
 <p align="center">Replace video backgrounds and relight subjects in four steps, without a mask.</p>
 
@@ -11,7 +13,9 @@
   <a href="#example-workflows">Workflows</a> ·
   <a href="#model-weights">Weights</a> ·
   <a href="https://registry.comfy.org/publishers/shaodingbao/nodes/comfyui-moback">Comfy Registry</a> ·
-  <a href="https://github.com/Orange-3DV-Team/MoBack">Python</a> ·
+  <a href="https://github.com/Orange-3DV-Team/MoBack">Python</a>
+  · <a href="https://huggingface.co/ShaoDingBao/MoBack-Turbo">Hugging Face</a>
+  · <a href="https://www.modelscope.cn/models/lalaalla/MoBack-Turbo">ModelScope</a> ·
   <a href="https://arxiv.org/abs/2612.03507">Paper</a>
 </p>
 
