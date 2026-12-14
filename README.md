@@ -21,7 +21,7 @@ Use the same **MoBack-Turbo Video Edit** node for a text prompt, a background im
 
 ## Installation
 
-Use **ComfyUI-MoBack 1.0.1 or newer** for the Qwen3-VL loading fixes. In ComfyUI-Manager, search for `comfyui-moback` and check the version before installing.
+Use **ComfyUI-MoBack 1.0.1 or newer** for the Qwen3-VL loading fixes. In ComfyUI-Manager, search for `comfyui-moback` and check the version before installing. If only 1.0.0 is listed as stable, select **nightly** to install directly from GitHub. Restart ComfyUI after installation.
 
 For a manual install, activate ComfyUI’s Python environment and run these commands **from the ComfyUI directory**.
 
@@ -83,7 +83,7 @@ ComfyUI/models/
 <details>
 <summary>FP8 checksums and tested Linux setup</summary>
 
-Tested on an RTX 4090 (24 GB) with ComfyUI 0.48.0, Python 3.10, PyTorch 2.7.1+cu126 and Transformers 4.57.6. If Triton reports a missing `Python.h`, install the development headers for ComfyUI’s Python version.
+Tested on an RTX 4090 (24 GB) with ComfyUI 0.48.0, Manager 4.6, Python 3.10, PyTorch 2.7.1+cu126 and Transformers 4.57.6. If Triton reports a missing `Python.h`, install the development headers for ComfyUI’s Python version.
 
 Run this from the ComfyUI directory. For a Manager install, use the installed folder name (usually `comfyui-moback`) in place of `ComfyUI-MoBack`. All four published files should report `OK`. Local re-exports can have different [checksums](MoBack-Turbo-FP8.sha256).
 
