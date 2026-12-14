@@ -21,7 +21,7 @@ Use the same **MoBack-Turbo Video Edit** node for a text prompt, a background im
 
 ## Installation
 
-Use **ComfyUI-MoBack 1.0.1 or newer** for the Qwen3-VL loading fixes. In ComfyUI-Manager, search for `comfyui-moback` and check the version before installing. If only 1.0.0 is listed as stable, select **nightly** to install directly from GitHub. Restart ComfyUI after installation.
+In ComfyUI-Manager, search for `comfyui-moback`. Click the version number on the card and select **1.0.1 or newer**. If the card still shows 1.0.0, choose **Latest (1.0.1)** in the menu. Click **Install** in that menu and restart ComfyUI.
 
 For a manual install, activate ComfyUI’s Python environment and run these commands **from the ComfyUI directory**.
 
