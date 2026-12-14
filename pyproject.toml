@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-moback"
 description = "Native in-process ComfyUI nodes for MoBack-Turbo: 4-step mask-free video background replacement & foreground relighting (Wan2.2 + Qwen3-VL, BF16 & FP8, Linux & Windows)."
-version = "1.0.0"
+version = "1.0.1"
 license = { file = "LICENSE" }
 dependencies = [
     "transformers>=4.57.0",
