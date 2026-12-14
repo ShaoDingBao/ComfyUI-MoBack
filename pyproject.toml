@@ -5,7 +5,7 @@ version = "1.0.1"
 license = { file = "LICENSE" }
 dependencies = [
     "transformers>=4.57.0",
-    "diffusers>=0.35.0",
+    "diffusers>=0.35.0,<0.40",
     "peft>=0.15.0",
     "accelerate>=1.0.0",
     "safetensors>=0.5.0",
