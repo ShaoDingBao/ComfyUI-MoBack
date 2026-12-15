@@ -4,7 +4,12 @@
 
 <h1 align="center">ComfyUI-MoBack</h1>
 
-<p align="center">Official nodes · <a href="https://github.com/ShaoDingBao">Dingbao Shao</a> · <a href="https://ymxbj.github.io/">Bojun Xiong</a> · <a href="https://orange-3dv-team.github.io/MoBack/#authors">All authors</a></p>
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.03507"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/arxiv.svg" alt="arXiv 2612.03507"></a>
+  <a href="https://huggingface.co/ShaoDingBao/MoBack-Turbo"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/huggingface.svg" alt="Hugging Face Models"></a>
+  <a href="https://www.modelscope.cn/models/lalaalla/MoBack-Turbo"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/modelscope.svg" alt="ModelScope Models"></a>
+  <a href="https://registry.comfy.org/publishers/shaodingbao/nodes/comfyui-moback"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/registry.svg" alt="Comfy Registry v1.0.1"></a>
+</p>
 
 <p align="center">Replace video backgrounds and relight subjects in four steps, without a mask.</p>
 
@@ -12,11 +17,7 @@
   <a href="https://orange-3dv-team.github.io/MoBack/start/?mode=comfy"><b>Get started</b></a> ·
   <a href="#example-workflows">Workflows</a> ·
   <a href="#model-weights">Weights</a> ·
-  <a href="https://registry.comfy.org/publishers/shaodingbao/nodes/comfyui-moback">Comfy Registry</a> ·
   <a href="https://github.com/Orange-3DV-Team/MoBack">Python</a>
-  · <a href="https://huggingface.co/ShaoDingBao/MoBack-Turbo">Hugging Face</a>
-  · <a href="https://www.modelscope.cn/models/lalaalla/MoBack-Turbo">ModelScope</a> ·
-  <a href="https://arxiv.org/abs/2612.03507">Paper</a>
 </p>
 
 [![Compare four MoBack-Turbo edits with the original footage](https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/moback-preview.webp)](https://orange-3dv-team.github.io/MoBack/)
@@ -128,5 +129,7 @@ If you already store the two experts in `models/diffusion_models/`, use **MoBack
 ---
 
 ## License & Citation
+
+[Dingbao Shao](https://github.com/ShaoDingBao) · [Bojun Xiong](https://ymxbj.github.io/) · [All authors](https://orange-3dv-team.github.io/MoBack/#authors)
 
 [MoBack: End-to-End Video Background Replacement with Versatile Guidance](https://arxiv.org/abs/2612.03507) · [BibTeX](https://github.com/Orange-3DV-Team/MoBack/blob/main/guides/research.md#citation) · [Apache 2.0](LICENSE)
