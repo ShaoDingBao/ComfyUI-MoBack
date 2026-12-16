@@ -24,6 +24,11 @@
 
 Use the same **MoBack-Turbo Video Edit** node for a text prompt, a background image or an edited keyframe. It works with native ComfyUI video nodes and VideoHelperSuite on Linux and Windows.
 
+## News
+
+- **2026-12-14** — Released **v1.0.1** on [Comfy Registry](https://registry.comfy.org/publishers/shaodingbao/nodes/comfyui-moback), improving Transformers compatibility and adding FP8 weight checksums.
+- **2026-12-10** — Released **v1.0.0** with native ComfyUI nodes, BF16 and FP8 checkpoints, and three ready-to-use workflows.
+
 ## Installation
 
 In ComfyUI-Manager, search for `comfyui-moback`. Click the version number on the card and select **1.0.1 or newer**. If the card still shows 1.0.0, choose **Latest (1.0.1)** in the menu. Click **Install** in that menu and restart ComfyUI.
