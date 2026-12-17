@@ -54,9 +54,9 @@ After placing the [weights](#model-weights), restart ComfyUI. For a first run, d
 
 | Mode | Workflow | Description |
 | :--- | :--- | :--- |
-| **Task A** | [`task_a_text_edit.json`](example_workflows/task_a_text_edit.json) | Text-guided background replacement & relighting |
-| **Task B** | [`task_b_bg_reference.json`](example_workflows/task_b_bg_reference.json) | Replace background using 1–3 reference background images |
-| **Task C** | [`task_c_keyframe_propagation.json`](example_workflows/task_c_keyframe_propagation.json) | Propagate 1–3 edited keyframes across the full video |
+| **Task&nbsp;A** | [`task_a_text_edit.json`](example_workflows/task_a_text_edit.json) | Text-guided background replacement & relighting |
+| **Task&nbsp;B** | [`task_b_bg_reference.json`](example_workflows/task_b_bg_reference.json) | Replace background using 1–3 reference background images |
+| **Task&nbsp;C** | [`task_c_keyframe_propagation.json`](example_workflows/task_c_keyframe_propagation.json) | Propagate 1–3 edited keyframes across the full video |
 
 For B and C, load a reference image with the same width and height as the source video. The default anchor `0` refers to the first frame. For C, use an edited full frame that includes the subject.
 
