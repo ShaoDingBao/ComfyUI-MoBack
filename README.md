@@ -5,6 +5,7 @@
 <h1 align="center">ComfyUI-MoBack</h1>
 
 <p align="center">
+  <a href="https://orange-3dv-team.github.io/MoBack/"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/project.svg" alt="Project Page"></a>
   <a href="https://arxiv.org/abs/2612.03507"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/arxiv.svg" alt="arXiv 2612.03507"></a>
   <a href="https://huggingface.co/ShaoDingBao/MoBack-Turbo"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/huggingface.svg" alt="Hugging Face Models"></a>
   <a href="https://www.modelscope.cn/models/lalaalla/MoBack-Turbo"><img src="https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/badges/modelscope.svg" alt="ModelScope Models"></a>
@@ -17,7 +18,7 @@
   <a href="https://orange-3dv-team.github.io/MoBack/start/?mode=comfy"><b>Get started</b></a> ·
   <a href="#example-workflows">Workflows</a> ·
   <a href="#model-weights">Weights</a> ·
-  <a href="https://github.com/Orange-3DV-Team/MoBack">Python</a>
+  <a href="https://github.com/Orange-3DV-Team/MoBack">MoBack&nbsp;Repo</a>
 </p>
 
 [![Compare four MoBack-Turbo edits with the original footage](https://raw.githubusercontent.com/Orange-3DV-Team/MoBack/main/assets/moback-preview.webp)](https://orange-3dv-team.github.io/MoBack/)
